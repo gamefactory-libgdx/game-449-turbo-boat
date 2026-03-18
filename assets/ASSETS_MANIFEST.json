@@ -1,0 +1,58 @@
+{
+  "archetype": "top-down-racer",
+  "selection": {
+    "sprites/vehicle": {
+      "pack": "pixel-vehicle-pack",
+      "source": "kenney",
+      "path": "kenney/pixel-vehicle-pack",
+      "type": "vehicle",
+      "theme": [
+        "generic",
+        "racing"
+      ],
+      "png_count": 79
+    },
+    "sprites/tileset": {
+      "pack": "sketch-town",
+      "source": "kenney",
+      "path": "kenney/sketch-town",
+      "type": "tileset",
+      "theme": [
+        "urban"
+      ],
+      "png_count": 349
+    },
+    "sprites/ui": {
+      "pack": "ui-pack-pixel-adventure",
+      "source": "kenney",
+      "path": "kenney/ui-pack-pixel-adventure",
+      "type": "ui",
+      "theme": [
+        "generic"
+      ],
+      "png_count": 513
+    },
+    "backgrounds/menu": {
+      "pack": "forest-and-trees-free-pixel-backgrounds",
+      "source": "craftpix",
+      "path": "craftpix/backgrounds/forest-and-trees-free-pixel-backgrounds",
+      "type": "background",
+      "theme": [
+        "fantasy",
+        "forest",
+        "nature"
+      ],
+      "png_count": 53
+    },
+    "backgrounds/game": {
+      "pack": "free-sky-with-clouds-pixel-art-backgrounds-pack-3",
+      "source": "craftpix",
+      "path": "craftpix/backgrounds/free-sky-with-clouds-pixel-art-backgrounds-pack-3",
+      "type": "background",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 24
+    }
+  }
+}
